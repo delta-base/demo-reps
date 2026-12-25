@@ -292,7 +292,7 @@ const heroPortrait=$('.hero-portrait');
 const heroPortraitSources={founder:heroPortrait.getAttribute('src'),sales:heroPortrait.getAttribute('data-sales-src')};
 const heroSettings={
   founder:{role:'THE INVESTOR MEETING',topic:'Your vision. Their terms.',quote:'“We like the business.\nBut we need more control.”',cue:'Get curious before you get defensive.',scenario:'fundraise',imageAlt:'Female founder listening attentively across a negotiation table',imagePosition:'66% center',imageWidth:1536,imageHeight:1024},
-  sales:{role:'THE PRICE CONVERSATION',topic:'Their pressure. Your value.',quote:'“We want to move forward.\nBut we need 15% off.”',cue:'Before changing the price, test the constraint behind the request.',scenario:'margin',imageAlt:'Male sales professional listening and smiling during a client conversation',imagePosition:'66% center',imageWidth:1216,imageHeight:882}
+  sales:{role:'THE OBJECTION',topic:'Their concern. Your curiosity.',quote:'“We like the solution.\nBut implementation will be too disruptive.”',cue:'Before you answer the objection, find out what is behind it.',scenario:'objection',imageAlt:'Male sales professional listening and smiling during a client conversation',imagePosition:'66% center',imageWidth:1216,imageHeight:882}
 };
 $$('[data-setting]').forEach(b=>b.addEventListener('click',()=>{
   const s=heroSettings[b.dataset.setting];
